@@ -2,10 +2,6 @@
 # Ludo - The Game v2.0
 
 Ludo, our popular Indian board game, completely implemented in C++
-
-<img src=./extras/ludoScreen.png
-raw=true alt=“ScreenShot”>
-
 _Ask any doubts in the #[Discussions](https://github.com/Praveen-kumar625/LUDO-GAME--PRAVEEN-.git) :D_
 
 ## Features
