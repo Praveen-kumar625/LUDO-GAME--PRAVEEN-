@@ -3,7 +3,7 @@
 
 Ludo, our popular Indian board game, completely implemented in C++
 
-# live link : https://praveenludo.netlify.app/
+# live link : https://ludo-praveen-kumar.netlify.app/
 _Ask any doubts in the #[Discussions](https://github.com/Praveen-kumar625/LUDO-GAME--PRAVEEN-.git) :D_
 
 ## Features
